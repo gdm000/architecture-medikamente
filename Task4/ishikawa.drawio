@@ -1,0 +1,160 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram id="e93bbb0c-3735-4d1e-aa26-dca606e26337" name="Ishikawa Migration">
+    <mxGraphModel dx="3497" dy="1427" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cat_Infra">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-355" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_Infra" value="Инфраструктура" style="shape=hexagon;fillColor=#CCE5FF;strokeColor=#004C99;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="-430" y="1020" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Infra_p0" value="Старый сервер (Windows Server)" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="1120" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Infra_0" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Infra_p0" target="cat_Infra" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Infra_p1" value="Нет резервного ЦОД" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="1160" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Infra_1" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Infra_p1" target="cat_Infra" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Infra_p3" value="Нет мониторинга" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="1200" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Infra_3" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Infra_p3" target="cat_Infra" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cat_Software">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-355" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_Software" value="Программное обеспечение" style="shape=hexagon;fillColor=#CCE5FF;strokeColor=#004C99;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="-430" y="720" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Software_p0" value="1С в файловом режиме" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="530" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Software_0" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Software_p0" target="cat_Software" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Software_p1" value="Excel как учётная система" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="570" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Software_1" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Software_p1" target="cat_Software" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Software_p2" value="Нет API-first" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="610" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Software_2" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Software_p2" target="cat_Software" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Software_p3" value="Нет шифрования" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-720" y="650" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Software_3" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Software_p3" target="cat_Software" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cat_Integration">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-835" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_Integration" value="Интеграция" style="shape=hexagon;fillColor=#CCE5FF;strokeColor=#004C99;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="-910" y="720" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Integration_p0" value="OLE с ККМ и 1С" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-1200" y="569" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Integration_0" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Integration_p0" target="cat_Integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Integration_p1" value="Нет API для лаборатории" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-1200" y="610" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Integration_1" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Integration_p1" target="cat_Integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Integration_p2" value="Нет шины данных" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-1200" y="650" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Integration_2" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Integration_p2" target="cat_Integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cat_People">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_People" value="Персонал" style="shape=hexagon;fillColor=#CCE5FF;strokeColor=#004C99;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="30" y="720" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="People_p0" value="Маленький IT-отдел" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="570" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_People_0" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="People_p0" target="cat_People" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="People_p1" value="Привычка к Excel" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="610" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_People_1" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="People_p1" target="cat_People" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="People_p2" value="Нет экспертизы по DevOps/PbD" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="650" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_People_2" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="People_p2" target="cat_People" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cat_Process">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat_Process" value="Процессы" style="shape=hexagon;fillColor=#CCE5FF;strokeColor=#004C99;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="30" y="1030" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Process_p0" value="Нет CI/CD" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="1120" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Process_0" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Process_p0" target="cat_Process" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Process_p1" value="Нет Dev/Test окружений" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="1160" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Process_1" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Process_p1" target="cat_Process" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Process_p2" value="Нет DR-процедур" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="1200" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Process_2" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Process_p2" target="cat_Process" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Process_p3" value="Нет SLA и мониторинга" style="shape=rectangle;fillColor=#FFFFCC;strokeColor=#999900;fontSize=11" parent="1" vertex="1">
+          <mxGeometry x="-240" y="1240" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_Process_3" style="edgeStyle=elbowEdgeStyle;endArrow=open;strokeColor=#000000;rounded=0;curved=0;" parent="1" source="Process_p3" target="cat_Process" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="grGSg3pIuh5xv2AW4dtd-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-920" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="grGSg3pIuh5xv2AW4dtd-1" value="узкие места при миграции" style="triangle;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="244" y="840" width="170" height="140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
